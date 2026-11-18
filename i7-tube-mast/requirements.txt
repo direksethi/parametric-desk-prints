@@ -1,0 +1,5 @@
+# CadQuery and build123d ship different builds of the same OCP module and cannot
+# share an environment, so this design gets its own.
+cadquery>=2.7
+trimesh
+matplotlib

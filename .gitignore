@@ -1,0 +1,17 @@
+# generated models, previews and slicer projects
+out/
+out_*/
+
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# slicer output
+*.gcode
+
+.DS_Store
