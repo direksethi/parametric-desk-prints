@@ -18,6 +18,7 @@ The repository also contains `creality_plate`, a small module that writes Creali
 | [continuity-holder](continuity-holder) | Monitor-top holder that carries a cased iPhone as a Continuity Camera webcam. | trimesh |
 | [i7-tube-mast](i7-tube-mast) | Mast that zip-ties to a Creality SPARKX i7 and holds the PTFE tube bundle in an arc. | CadQuery |
 | [split-tube-cap](split-tube-cap) | End cap for a tube with a pole through it, such as a monitor arm base. Two D-shaped halves close around the pole and press in on two ribs, so nothing is taken apart to fit it. | manifold3d |
+| [rod-shelf-top](rod-shelf-top) | Flat top plate for a shelf whose surface is a row of parallel round rods. Fingers drop between the rods, a front lip hides the rod ends, and a plate longer than the bed is split into equal pieces. Lifts straight off. | manifold3d |
 
 | | |
 | --- | --- |
@@ -25,6 +26,8 @@ The repository also contains `creality_plate`, a small module that writes Creali
 | ![Name keychains](docs/keychains.png) | ![Continuity Camera holder](docs/continuity-holder.png) |
 
 ![Split tube cap: one half, the closed cap, and a section in the tube](docs/split-tube-cap.png)
+
+![Rod shelf top: one piece as printed, the plate on four rods, and a section across the rods](docs/rod-shelf-top.png)
 
 ## Requirements
 
@@ -71,6 +74,7 @@ Other entry points:
 | continuity-holder | `python holder_v2.py` | `preview.py` draws it, `plate.py` writes the slicer project. |
 | i7-tube-mast | `python tube_mast.py` | Separate environment, see above. |
 | split-tube-cap | `python cap.py` then `python plate.py` | Set `TUBE_ID` and `POLE`. `render.py` draws the halves and a section. |
+| rod-shelf-top | `python top.py` then `python plate.py` | Set `ROD_D`, `RODS`, `PITCH` and `LENGTH`. `top.py` checks that the plate clears the rods and prints without supports. `render.py` draws it. |
 
 To fit a part to your own hardware, open the script and edit the constants at the top. They are in millimetres and each has a comment saying what it measures.
 
